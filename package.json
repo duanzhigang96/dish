@@ -1,0 +1,36 @@
+{
+  "name": "dish",
+  "version": "1.0.0",
+  "description": "A Vue.js application for ordering dishes with categorized menus.",
+  "main": "src/main.ts",
+  "scripts": {
+    "serve": "vite",
+    "build": "vite build",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "element-plus": "^2.10.7",
+    "vue": "^3.2.0",
+    "vue-router": "^4.0.0",
+    "vuex": "^4.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^7.0.0",
+    "eslint-plugin-vue": "^7.0.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.12",
+    "typescript": "^4.1.0",
+    "vite": "^7.1.2"
+  },
+  "keywords": [
+    "vue",
+    "dish",
+    "ordering",
+    "menu"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
